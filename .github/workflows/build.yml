@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate Android platform files
         run: |
-          flutter create --platforms=android .
+          flutter create --platforms=android --project-name beytak_ashal --org com.beytak.ashal .
           rm -rf test
 
       - name: Configure Android manifest and permissions
